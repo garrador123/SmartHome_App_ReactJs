@@ -1,0 +1,513 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&family=Space+Mono:wght@400;700&display=swap");
+
+:root {
+  font-family: "Nunito", "Segoe UI", sans-serif;
+  color: #163a63;
+  background: #bfe8ef;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(197, 238, 229, 0.82), rgba(166, 221, 228, 0.82)),
+    repeating-linear-gradient(0deg, transparent 0 35px, rgba(76, 150, 172, 0.08) 36px 37px);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 22px;
+}
+
+#root {
+  width: min(1180px, 100%);
+  min-height: calc(100vh - 44px);
+  background: rgba(206, 240, 230, 0.78);
+  border: 1px solid rgba(26, 82, 111, 0.18);
+  box-shadow: 0 18px 45px rgba(36, 100, 119, 0.16);
+  padding: 18px 24px 16px;
+}
+
+#root > nav {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 7px 10px 12px;
+  border-bottom: 1px solid rgba(44, 112, 141, 0.18);
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+#root > nav a {
+  color: #245f87;
+  text-decoration: none;
+}
+
+#root > nav a:hover {
+  color: #0a83a5;
+  text-decoration: underline;
+}
+
+.course-slide {
+  width: 100%;
+  min-height: 720px;
+  position: relative;
+  color: #163a63;
+  padding-bottom: 34px;
+}
+
+.course-header {
+  min-height: 155px;
+  position: relative;
+  padding: 18px 30px 10px;
+  border-bottom: 1px solid rgba(26, 82, 111, 0.06);
+}
+
+.course-kicker {
+  display: flex;
+  flex-direction: column;
+  font-style: italic;
+  font-weight: 800;
+  color: #163b75;
+  text-shadow: 2px 2px 0 rgba(0, 174, 196, 0.17);
+  line-height: 1.05;
+  font-size: clamp(24px, 3vw, 42px);
+  transform: rotate(-1deg);
+  letter-spacing: -1px;
+}
+
+.course-header h1,
+.course-header h2 {
+  margin: 0;
+  color: #173c69;
+  font-style: italic;
+  text-shadow: 2px 2px 0 rgba(0, 174, 196, 0.15);
+}
+
+.course-header h1 {
+  margin-top: 14px;
+  margin-left: 35px;
+  font-size: clamp(19px, 2.2vw, 31px);
+}
+
+.course-header h2 {
+  margin-top: 8px;
+  margin-left: 70px;
+  font-size: clamp(18px, 2vw, 29px);
+}
+
+.react-router-mark {
+  position: absolute;
+  top: 50px;
+  right: 38px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #17385c;
+  font-size: 23px;
+  line-height: 1;
+}
+
+.react-router-mark strong {
+  border-bottom: 3px solid #ef3038;
+  padding: 4px 2px 1px;
+  font-weight: 800;
+}
+
+.router-orbits {
+  width: 72px;
+  height: 58px;
+  position: relative;
+  transform: rotate(-18deg);
+}
+
+.router-orbits i {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #1a4f75;
+  box-shadow: 19px 16px 0 #ef3038, 38px 3px 0 #1a4f75, 44px 24px 0 #ef3038;
+}
+
+.router-orbits i:nth-child(1) {
+  left: 4px;
+  top: 32px;
+}
+
+.router-orbits i:nth-child(2) {
+  left: 26px;
+  top: 5px;
+  background: #ef3038;
+}
+
+.router-orbits i:nth-child(3) {
+  left: 52px;
+  top: 32px;
+  background: #1a4f75;
+}
+
+.lesson {
+  padding: 18px 18px 10px;
+}
+
+.lesson h3 {
+  margin: 0 0 18px;
+  color: #17385c;
+  font-size: 20px;
+  font-style: italic;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.lesson-grid {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.86fr) minmax(440px, 1.14fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.lesson-copy {
+  min-width: 0;
+  padding-top: 35px;
+  color: #214c75;
+  font-size: 16px;
+  font-style: italic;
+  line-height: 1.45;
+}
+
+.lesson-intro {
+  margin: 0 0 28px;
+  font-weight: 800;
+  font-size: 19px;
+  color: #31517d;
+}
+
+.lesson-breadcrumb {
+  width: 88%;
+  min-height: 74px;
+  margin: 0 auto 28px;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  justify-content: center;
+  gap: 4px;
+  background: rgba(241, 248, 231, 0.7);
+  border: 1px solid rgba(65, 123, 148, 0.08);
+  padding: 10px;
+  font-style: normal;
+  font-weight: 800;
+}
+
+.lesson-breadcrumb button {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  color: #245f87;
+  font: inherit;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.lesson-breadcrumb button:hover {
+  text-decoration: underline;
+}
+
+.lesson-breadcrumb small {
+  flex-basis: 100%;
+  color: #31517d;
+  text-align: center;
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+.lesson-note,
+.lesson-example {
+  font-size: 17px;
+  font-weight: 800;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.lesson-note {
+  margin: 0 0 12px;
+}
+
+.lesson-example {
+  margin: 0;
+}
+
+.code-column {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.code-window {
+  width: 100%;
+  margin: 0;
+  position: relative;
+  overflow: auto;
+  background: #263b50;
+  color: #d8e4ec;
+  border: 2px solid #b8d4d9;
+  border-radius: 7px;
+  box-shadow: 0 8px 18px rgba(35, 84, 103, 0.14);
+  font-family: "Space Mono", Consolas, monospace;
+  font-size: 13px;
+  line-height: 1.55;
+  padding: 36px 18px 18px;
+  white-space: pre-wrap;
+  text-align: left;
+}
+
+.window-dots {
+  position: absolute;
+  left: 12px;
+  top: 10px;
+  display: flex;
+  gap: 6px;
+}
+
+.window-dots i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #ff6666;
+}
+
+.window-dots i:nth-child(2) {
+  background: #f5c84b;
+}
+
+.window-dots i:nth-child(3) {
+  background: #70c78c;
+}
+
+.code-small {
+  min-height: 112px;
+  padding-top: 16px;
+}
+
+.code-muted {
+  color: #90a6b6;
+}
+
+.code-string {
+  color: #9ad69a;
+}
+
+.code-keyword {
+  color: #7bbcf0;
+}
+
+.code-red {
+  color: #ff7d86;
+}
+
+.code-tag {
+  color: #9fe2d0;
+}
+
+.code-prop {
+  color: #f4d07b;
+}
+
+.code-comment {
+  color: #91a0ad;
+  font-style: italic;
+}
+
+.demo-button {
+  align-self: flex-end;
+  border: 0;
+  border-radius: 5px;
+  background: #ff3f49;
+  color: white;
+  box-shadow: 0 5px 14px rgba(180, 51, 63, 0.22);
+  font-family: "Nunito", sans-serif;
+  font-weight: 800;
+  padding: 9px 15px;
+  cursor: pointer;
+}
+
+.demo-button:hover {
+  background: #df2e38;
+}
+
+.course-footer {
+  position: absolute;
+  left: 18px;
+  right: 18px;
+  bottom: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  color: #2a5e86;
+  font-size: 15px;
+  font-style: italic;
+  font-weight: 800;
+  border-top: 1px solid rgba(44, 112, 141, 0.08);
+  padding-top: 8px;
+}
+
+.course-footer strong {
+  font-size: 17px;
+  font-style: normal;
+}
+
+.simple-page {
+  width: 100%;
+  min-height: 650px;
+  display: grid;
+  place-items: center;
+  color: #17385c;
+}
+
+.form-section {
+  width: min(460px, 100%);
+  padding: 24px 0;
+}
+
+.form-section h1 {
+  margin: 0 0 20px;
+}
+
+.form-section form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-section label {
+  margin-bottom: 5px;
+  font-weight: 800;
+}
+
+.form-section input,
+.form-section select,
+.form-section textarea {
+  width: 100%;
+  margin-bottom: 16px;
+  padding: 10px 12px;
+  border: 1px solid #5b8ba3;
+  border-radius: 5px;
+  background: #f7fcfa;
+  color: #163a63;
+  font: inherit;
+}
+
+.form-section textarea {
+  resize: vertical;
+}
+
+.form-section input:focus-visible,
+.form-section select:focus-visible,
+.form-section textarea:focus-visible,
+.form-section button:focus-visible {
+  outline: 2px solid #0a83a5;
+  outline-offset: 2px;
+}
+
+.form-section button {
+  align-self: flex-start;
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 5px;
+  background: #245f87;
+  color: white;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.form-section button:hover {
+  background: #17385c;
+}
+
+.form-success {
+  margin: 20px 0 0;
+  padding: 12px 14px;
+  border-radius: 5px;
+  background: #f7fcfa;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 850px) {
+  body {
+    padding: 10px;
+  }
+
+  #root {
+    min-height: calc(100vh - 20px);
+    padding: 10px 12px;
+  }
+
+  #root > nav {
+    flex-wrap: wrap;
+  }
+
+  .course-slide {
+    min-height: 900px;
+  }
+
+  .course-header {
+    min-height: 210px;
+  }
+
+  .react-router-mark {
+    top: 112px;
+    right: 20px;
+  }
+
+  .lesson-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lesson-copy {
+    padding-top: 8px;
+  }
+
+  .lesson-breadcrumb {
+    width: 100%;
+  }
+
+  .course-footer {
+    bottom: 0;
+  }
+}
+
+@media (max-width: 520px) {
+  .course-header {
+    padding-inline: 12px;
+  }
+
+  .course-kicker {
+    font-size: 22px;
+  }
+
+  .course-header h1,
+  .course-header h2 {
+    margin-left: 12px;
+  }
+
+  .react-router-mark {
+    transform: scale(0.78);
+    transform-origin: right top;
+  }
+
+  .lesson {
+    padding-inline: 4px;
+  }
+}
